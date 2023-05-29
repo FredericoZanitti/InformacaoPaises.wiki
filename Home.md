@@ -9,3 +9,5 @@ Um print do sistema funcionando em um computador:
 Funcionando em um mobile:
 
 ![Responsividade - Computador](https://zanitti.com.br/imagens/outras/if_mobile.jpg)
+
+![Responsividade - Computador](https://zanitti.com.br/imagens/outras/if_mobile2.jpg)
